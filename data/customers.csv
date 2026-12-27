@@ -1,0 +1,5 @@
+customer_id,name,email,country,updated_at
+101,Alice Smith,alice@example.com,us,2026-01-01 10:00:00
+102,Bob Jones,bob@example.com,ca,2026-01-01 11:00:00
+101,Alice Smith,alice.smith@example.com,us,2026-01-02 09:00:00
+103,Carol Lee,carol@example.com,gb,2026-01-02 12:00:00
